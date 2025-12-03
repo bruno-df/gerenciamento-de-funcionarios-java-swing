@@ -1,0 +1,14 @@
+[
+  {
+    "login": "admin",
+    "senha": "1234",
+    "nomeCompleto": "Administrador do Sistema",
+    "admin": true
+  },
+  {
+    "login": "teste",
+    "senha": "54321",
+    "nomeCompleto": "Bruno Fonteles",
+    "admin": false
+  }
+]

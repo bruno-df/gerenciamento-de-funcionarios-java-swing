@@ -1,0 +1,26 @@
+[
+  {
+    "matricula": "55555",
+    "nome": "Thiago",
+    "cargo": "especialista em infraestrutura",
+    "salario": 4000.0,
+    "dataAdmissao": "03/07/2010",
+    "loginResponsavel": "teste"
+  },
+  {
+    "matricula": "999999",
+    "nome": "Marcos",
+    "cargo": "Dev senior",
+    "salario": 5000.0,
+    "dataAdmissao": "20/05/2000",
+    "loginResponsavel": "admin"
+  },
+  {
+    "matricula": "55555",
+    "nome": "ana",
+    "cargo": "analista de RH",
+    "salario": 6000.0,
+    "dataAdmissao": "05/01/2015",
+    "loginResponsavel": "admin"
+  }
+]
